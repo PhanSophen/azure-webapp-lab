@@ -52,4 +52,4 @@ jobs:
           app-name: 'Phansophen'
           slot-name: 'Production'
           package: .
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_DAFCC72347A64650B5B54C438D317AD0 }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_AF300193789D447C8ACEDE6594994E5A }}
